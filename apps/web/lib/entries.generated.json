@@ -1128,6 +1128,70 @@
     "checked": "2026-12-02"
   },
   {
+    "num": "011-251-0110",
+    "name": "北海道警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.hokkaido.lg.jp/foreign/01_english/english-top.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "023-626-0110",
+    "name": "山形県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.yamagata.jp/kensei/police/index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "029-301-0110",
+    "name": "茨城県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.ibaraki.jp/kenkei/a05_introduction/info/headoffice.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "028-621-0110",
+    "name": "栃木県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.tochigi.lg.jp/keisatu/n04/soudan/kakusyumadoguti.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "048-832-0110",
+    "name": "埼玉県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.saitama.lg.jp/d0020/kenke/kinkyu110-110ban.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "025-285-0110",
+    "name": "新潟県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.niigata.lg.jp/site/kenkei/syoukai-honbuannai-honbuannai.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "076-225-0110",
+    "name": "石川県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www2.police.pref.ishikawa.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "076-441-2211",
+    "name": "富山県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://police.pref.toyama.jp/",
+    "checked": "2026-12-02"
+  },
+  {
     "num": "055-221-0110",
     "name": "山梨県警察本部",
     "sub": "代表電話",
