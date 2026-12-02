@@ -1302,5 +1302,37 @@
     "cat": "公共機関",
     "source": "https://www.pref.kagoshima.jp/ja07/police/soudan/soudan/soudan_1.html",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "019-653-0110",
+    "name": "岩手県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.iwate.jp/kenkei/shinsei/kotsu/3001325/3001334.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "083-933-0110",
+    "name": "山口県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.yamaguchi.lg.jp/site/police/list6-47.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "097-536-2131",
+    "name": "大分県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.oita.jp/site/keisatu-saiyou/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0985-31-0110",
+    "name": "宮崎県警察本部",
+    "sub": "警察本部の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.miyazaki.lg.jp/police/intro/kakusho/kakusho.html",
+    "checked": "2026-12-02"
   }
 ]
