@@ -974,5 +974,117 @@
     "cat": "交通",
     "source": "https://www.solaseedair.jp/contact/",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-108-420",
+    "name": "ゆうちょ銀行",
+    "sub": "ゆうちょコールセンター",
+    "cat": "銀行・カード",
+    "source": "https://www.jp-bank.japanpost.jp/contact/ctt_index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-691-068",
+    "name": "楽天銀行",
+    "sub": "カスタマーセンター（個人口座）",
+    "cat": "銀行・カード",
+    "source": "https://www.rakuten-bank.co.jp/info/2025/250226-2.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-691-021",
+    "name": "楽天銀行",
+    "sub": "カスタマーセンター（デビットカード）",
+    "cat": "銀行・カード",
+    "source": "https://www.rakuten-bank.co.jp/debit-card/support/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-444-964",
+    "name": "PayPay銀行",
+    "sub": "キャッシュカード・トークン紛失の連絡",
+    "cat": "銀行・カード",
+    "source": "https://www.paypay-bank.co.jp/support/customer.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-4376-8506",
+    "name": "PayPay銀行",
+    "sub": "振り込め詐欺被害ご相談窓口",
+    "cat": "銀行・カード",
+    "source": "https://www.paypay-bank.co.jp/support/customer.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-794-082",
+    "name": "JCB",
+    "sub": "紛失盗難受付デスク",
+    "cat": "銀行・カード",
+    "source": "https://www.jcb.co.jp/support/lost-and-stolen.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-666-910",
+    "name": "楽天カード",
+    "sub": "コンタクトセンター",
+    "cat": "銀行・カード",
+    "source": "https://www.rakuten-card.co.jp/support/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-071-090",
+    "name": "イオンカード",
+    "sub": "イオンカードコールセンター",
+    "cat": "銀行・カード",
+    "source": "https://www.aeon.co.jp/inquiry/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-131-089",
+    "name": "イオン銀行",
+    "sub": "イオン銀行コールセンター",
+    "cat": "銀行・カード",
+    "source": "https://www.aeon.co.jp/inquiry/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-711-372",
+    "name": "セブン-イレブン・ジャパン",
+    "sub": "お客様相談室",
+    "cat": "小売・生活",
+    "source": "https://www.sej.co.jp/privacy_policy.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-073-963",
+    "name": "ローソン",
+    "sub": "ローソンカスタマーセンター",
+    "cat": "小売・生活",
+    "source": "https://lawson-faq.lawson.co.jp/faq/show/137?category_id=2&site_domain=default",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-079-188",
+    "name": "ファミリーマート",
+    "sub": "お客様相談室",
+    "cat": "小売・生活",
+    "source": "https://www.inq.family.co.jp/familymart/QA_Customer/web/knowledge13447.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-014-210",
+    "name": "ニトリ",
+    "sub": "お客様相談室（固定電話から）",
+    "cat": "小売・生活",
+    "source": "https://www.nitori-net.jp/ec/characteristic/kaden-onlineadviser/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-064-210",
+    "name": "ニトリ",
+    "sub": "お客様相談室（携帯電話から）",
+    "cat": "小売・生活",
+    "source": "https://www.nitori-net.jp/ec/characteristic/kaden-onlineadviser/",
+    "checked": "2026-12-02"
   }
 ]
