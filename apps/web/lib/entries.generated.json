@@ -630,5 +630,53 @@
     "cat": "公共機関",
     "source": "https://www.police.pref.okinawa.jp/",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-200-000",
+    "name": "ヤマト運輸",
+    "sub": "コールセンター（ナビダイヤル）",
+    "cat": "物流",
+    "source": "https://www.kuronekoyamato.co.jp/ytc/info/info_260916_1.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-232-886",
+    "name": "日本郵便",
+    "sub": "お客様サービス相談センター（固定電話から）",
+    "cat": "物流",
+    "source": "https://www.post.japanpost.jp/question/contact-us/index2.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0800-919-0157",
+    "name": "ソフトバンク",
+    "sub": "カスタマーサポート総合案内（一般電話から）",
+    "cat": "通信",
+    "source": "https://www.softbank.jp/online-shop/contacts/tokutei/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-956-999",
+    "name": "三井住友銀行",
+    "sub": "フリーダイヤル（預金の不正払戻の連絡・時間外）",
+    "cat": "銀行・カード",
+    "source": "https://www.smbc.co.jp/contact_list.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-002-211",
+    "name": "東京ガス",
+    "sub": "お客さまセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.tokyo-gas.co.jp/important/notice_01.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-3344-9100",
+    "name": "東京ガス",
+    "sub": "お客さまセンター（IP電話・海外から）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.tokyo-gas.co.jp/important/notice_01.html",
+    "checked": "2026-12-02"
   }
 ]
