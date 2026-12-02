@@ -678,5 +678,157 @@
     "cat": "電力・ガス・水道",
     "source": "https://www.tokyo-gas.co.jp/important/notice_01.html",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-12-6565",
+    "name": "北海道電力",
+    "sub": "ほくでん契約センター（電気のお申し込み）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.hepco.co.jp/home/move/move02.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "011-251-1111",
+    "name": "北海道電力",
+    "sub": "本店",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.hepco.co.jp/corporate/company/branch/index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-550-220",
+    "name": "東北電力",
+    "sub": "お問い合わせ（その他）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.tohoku-epco.co.jp/dprivate/inquery/call/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-066-774",
+    "name": "東北電力",
+    "sub": "ご契約のお申込み",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.tohoku-epco.co.jp/dprivate/inquery/call/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-776-453",
+    "name": "北陸電力",
+    "sub": "お客さまサービスセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.rikuden.co.jp/m/toiawase/index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-181-210",
+    "name": "中国電力",
+    "sub": "お問い合わせ（鳥取県）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.energia.co.jp/office/add-sales.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-833-103",
+    "name": "中国電力",
+    "sub": "お問い合わせ（島根県）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.energia.co.jp/office/add-sales.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-411-669",
+    "name": "中国電力",
+    "sub": "お問い合わせ（岡山県）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.energia.co.jp/office/add-sales.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-297-510",
+    "name": "中国電力",
+    "sub": "お問い合わせ（広島県）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.energia.co.jp/office/add-sales.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-612-530",
+    "name": "中国電力",
+    "sub": "お問い合わせ（山口県）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.energia.co.jp/office/add-sales.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-459-123",
+    "name": "四国電力",
+    "sub": "引越し専用ダイヤル",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.yonden.co.jp/customer/contact/contact.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-586-391",
+    "name": "沖縄電力",
+    "sub": "料金・その他のお問い合わせ",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.okiden.co.jp/common/contact/kouri/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-586-390",
+    "name": "沖縄電力",
+    "sub": "お引越しの申込み",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.okiden.co.jp/common/contact/kouri/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-091-100",
+    "name": "東京都水道局",
+    "sub": "お客さまセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.waterworks.metro.tokyo.lg.jp/tetsuduki/madoguchi/center",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "045-847-6262",
+    "name": "横浜市水道局",
+    "sub": "お客さまサービスセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/suido-gesui/suido/toiawase/osc.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-6458-1132",
+    "name": "大阪市水道局",
+    "sub": "お客さまセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.city.osaka.lg.jp/suido/page/0000019257.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "052-884-5959",
+    "name": "名古屋市上下水道局",
+    "sub": "お客さま受付センター（名水ダイヤル）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.water.city.nagoya.jp/category/renraku/1040.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "011-211-7770",
+    "name": "札幌市水道局",
+    "sub": "水道局電話受付センター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.city.sapporo.jp/suido/riyosya/contact/emergency.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "092-532-1010",
+    "name": "福岡市水道局",
+    "sub": "お客さまセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.city.fukuoka.lg.jp/mizu/eigyo/non-japanese.html",
+    "checked": "2026-12-02"
   }
 ]
