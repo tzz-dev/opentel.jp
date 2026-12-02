@@ -1,34 +1,30 @@
 import { digitsOf, type Entry } from "./lookup";
+import { CATEGORY_ORDER } from "./seed";
+import generated from "./entries.generated.json";
 
-/** 最終確認日（v1 データベース） */
-export const CHECKED = "2026年11月29日";
-
-// 原型段階のデモ収録（公式確認済み）。正式版は種子CSVから生成する。
-const ENTRIES: Entry[] = [
-  { num: "0120-995-001", name: "東京電力エナジーパートナー", sub: "規制料金向け窓口", cat: "電力・ガス・水道" },
-  { num: "03-5321-1111", name: "東京都庁", sub: "代表電話", cat: "公共機関" },
-  { num: "045-671-2121", name: "横浜市役所", sub: "代表電話", cat: "公共機関" },
-  { num: "0570-200-222", name: "東京メトロ", sub: "お客様センター", cat: "交通" },
-  { num: "0120-860-777", name: "三菱UFJ銀行", sub: "公式窓口", cat: "銀行・カード" },
-  { num: "052-951-1611", name: "愛知県警察本部", sub: "代表電話", cat: "公共機関", spoofed: true },
-];
+// 収録データは data/entries.csv が正本。`pnpm data:build` で entries.generated.json を生成する。
+const ENTRIES: Entry[] = generated;
 
 export const DB: Record<string, Entry> = Object.fromEntries(
   ENTRIES.map((e) => [digitsOf(e.num), e]),
 );
 
-/** 分類ごとの収録件数（全件）。demo は原型で表示している代表例。 */
-export const CATEGORIES: { name: string; count: number }[] = [
-  { name: "電力・ガス・水道", count: 55 },
-  { name: "公共機関", count: 32 },
-  { name: "交通", count: 24 },
-  { name: "物流", count: 16 },
-  { name: "通信", count: 14 },
-  { name: "銀行・カード", count: 7 },
-  { name: "小売・生活", count: 5 },
-];
+/** 分類ごとの収録件数（実データから集計。表示順は CATEGORY_ORDER）。 */
+export const CATEGORIES: { name: string; count: number }[] = CATEGORY_ORDER.map((name) => ({
+  name,
+  count: ENTRIES.filter((e) => e.cat === name).length,
+}));
 
-export const TOTAL = CATEGORIES.reduce((a, c) => a + c.count, 0);
+export const TOTAL = ENTRIES.length;
+
+/** 最終確認日（収録データのうち最新の checked） */
+export const CHECKED = formatDate(ENTRIES.map((e) => e.checked).sort().at(-1) ?? "");
+
+/** "2026-11-29" → "2026年11月29日" */
+export function formatDate(iso: string) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+  return m ? `${m[1]}年${+m[2]}月${+m[3]}日` : iso;
+}
 
 export const entriesByCategory = (cat: string) => ENTRIES.filter((e) => e.cat === cat);
 

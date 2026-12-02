@@ -1,0 +1,7 @@
+num,name,sub,cat,source_url,checked_at,spoofed
+0120-995-001,東京電力エナジーパートナー,規制料金向け窓口,電力・ガス・水道,https://www.tepco.co.jp/ep/,2026-11-29,
+03-5321-1111,東京都庁,代表電話,公共機関,https://www.metro.tokyo.lg.jp/,2026-11-29,
+045-671-2121,横浜市役所,代表電話,公共機関,https://www.city.yokohama.lg.jp/,2026-11-29,
+0570-200-222,東京メトロ,お客様センター,交通,https://www.tokyometro.jp/,2026-11-29,
+0120-860-777,三菱UFJ銀行,公式窓口,銀行・カード,https://www.bk.mufg.jp/,2026-11-29,
+052-951-1611,愛知県警察本部,代表電話,公共機関,https://www.police.pref.aichi.jp/,2026-11-29,true
