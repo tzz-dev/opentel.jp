@@ -1190,5 +1190,117 @@
     "cat": "公共機関",
     "source": "https://police.pref.toyama.jp/",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "055-221-0110",
+    "name": "山梨県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.yamanashi.jp/police/sosiki/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "026-233-0110",
+    "name": "長野県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.nagano.lg.jp/police/soudan/list.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "058-271-2424",
+    "name": "岐阜県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.gifu.lg.jp/site/police/3993.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "054-271-0110",
+    "name": "静岡県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.shizuoka.jp/police/sodan/kujo.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "077-522-1231",
+    "name": "滋賀県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.shiga.lg.jp/police/soudan/303128/351785.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "075-451-9111",
+    "name": "京都府警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.kyoto.jp/fukei/site/keimu_k/shozaiti/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0857-23-0110",
+    "name": "鳥取県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.tottori.lg.jp/206061.htm",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0852-26-0110",
+    "name": "島根県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.shimane.lg.jp/police/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "086-234-0110",
+    "name": "岡山県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.okayama.jp/site/kouaniinkai/979181.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "082-228-0110",
+    "name": "広島県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.hiroshima.lg.jp/site/police/kengaku.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "087-833-0110",
+    "name": "香川県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.kagawa.lg.jp/police/kenkei/renrakusaki.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "095-820-0110",
+    "name": "長崎県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.nagasaki.jp/police/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "096-381-0110",
+    "name": "熊本県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.kumamoto.jp/soshiki/26.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "099-206-0110",
+    "name": "鹿児島県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.kagoshima.jp/ja07/police/soudan/soudan/soudan_1.html",
+    "checked": "2026-12-02"
   }
 ]
