@@ -1390,5 +1390,21 @@
     "cat": "交通",
     "source": "https://www.jrkyushu.co.jp/contact/",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-200-222",
+    "name": "東京メトロ",
+    "sub": "お客様センター（その他のお問い合わせ）",
+    "cat": "交通",
+    "source": "https://www.tokyometro.jp/support/telephone/index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-033-555",
+    "name": "東京メトロ",
+    "sub": "お忘れ物のお問い合わせ",
+    "cat": "交通",
+    "source": "https://www.tokyometro.jp/support/telephone/index.html",
+    "checked": "2026-12-02"
   }
 ]
