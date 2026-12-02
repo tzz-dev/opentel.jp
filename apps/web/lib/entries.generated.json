@@ -1334,5 +1334,21 @@
     "cat": "公共機関",
     "source": "https://www.pref.miyazaki.lg.jp/police/intro/kakusho/kakusho.html",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-029-222",
+    "name": "ANA",
+    "sub": "国内線予約・案内センター",
+    "cat": "交通",
+    "source": "https://www.ana.co.jp/group/investors/stock/benefit/grpinformation.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-800-000",
+    "name": "NTTドコモ",
+    "sub": "ドコモ インフォメーションセンター（一般電話・他社携帯から）",
+    "cat": "通信",
+    "source": "https://www.docomo.ne.jp/service/world/roaming/support/os_inquiry.html",
+    "checked": "2026-12-02"
   }
 ]
