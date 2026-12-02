@@ -1374,5 +1374,21 @@
     "cat": "交通",
     "source": "https://www.jr-odekake.net/info/info.html",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "050-3772-3910",
+    "name": "JR東海",
+    "sub": "お問い合わせセンター（時刻・運賃料金・運行情報）",
+    "cat": "交通",
+    "source": "https://jr-central.co.jp/info/fee.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-00-5154",
+    "name": "JR九州",
+    "sub": "お客さま相談センター（ご意見・ご要望）",
+    "cat": "交通",
+    "source": "https://www.jrkyushu.co.jp/contact/",
+    "checked": "2026-12-02"
   }
 ]
