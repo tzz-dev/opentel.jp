@@ -1350,5 +1350,29 @@
     "cat": "通信",
     "source": "https://www.docomo.ne.jp/service/world/roaming/support/os_inquiry.html",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "0776-22-2880",
+    "name": "福井県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/ichiran-ichiran.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0800-777-8810",
+    "name": "関西電力",
+    "sub": "低圧のお客さま（ご契約・料金・その他のお問い合わせ）",
+    "cat": "電力・ガス・水道",
+    "source": "https://biz.kepco.jp/support/contact/tel/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-00-2486",
+    "name": "JR西日本",
+    "sub": "お客様センター（列車の時刻・運賃・料金・運行情報）",
+    "cat": "交通",
+    "source": "https://www.jr-odekake.net/info/info.html",
+    "checked": "2026-12-02"
   }
 ]
