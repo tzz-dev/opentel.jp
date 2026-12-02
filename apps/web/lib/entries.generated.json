@@ -1406,5 +1406,13 @@
     "cat": "交通",
     "source": "https://www.tokyometro.jp/support/telephone/index.html",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "052-961-2111",
+    "name": "愛知県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.aichi.jp/",
+    "checked": "2026-12-02"
   }
 ]
