@@ -4,48 +4,1087 @@
     "name": "東京電力エナジーパートナー",
     "sub": "規制料金向け窓口",
     "cat": "電力・ガス・水道",
-    "source": "https://www.tepco.co.jp/ep/",
-    "checked": "2026-11-29"
-  },
-  {
-    "num": "03-5321-1111",
-    "name": "東京都庁",
-    "sub": "代表電話",
-    "cat": "公共機関",
-    "source": "https://www.metro.tokyo.lg.jp/",
-    "checked": "2026-11-29"
+    "source": "https://www.tepco.co.jp/ep/support/cc/index-j.html",
+    "checked": "2026-12-02"
   },
   {
     "num": "045-671-2121",
     "name": "横浜市役所",
     "sub": "代表電話",
     "cat": "公共機関",
-    "source": "https://www.city.yokohama.lg.jp/",
-    "checked": "2026-11-29"
-  },
-  {
-    "num": "0570-200-222",
-    "name": "東京メトロ",
-    "sub": "お客様センター",
-    "cat": "交通",
-    "source": "https://www.tokyometro.jp/",
-    "checked": "2026-11-29"
+    "source": "https://www.city.yokohama.lg.jp/lang/residents/ej/office/YokohamaCityHall_Y.html",
+    "checked": "2026-12-02"
   },
   {
     "num": "0120-860-777",
     "name": "三菱UFJ銀行",
-    "sub": "公式窓口",
+    "sub": "コールセンター",
     "cat": "銀行・カード",
-    "source": "https://www.bk.mufg.jp/",
-    "checked": "2026-11-29"
+    "source": "https://direct.bk.mufg.jp/fw/ib_guide/index.html",
+    "checked": "2026-12-02"
   },
   {
-    "num": "052-951-1611",
-    "name": "愛知県警察本部",
+    "num": "011-231-4111",
+    "name": "北海道庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.hokkaido.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "017-722-1111",
+    "name": "青森県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.aomori.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "019-651-3111",
+    "name": "岩手県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.iwate.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "022-211-2111",
+    "name": "宮城県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.miyagi.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "018-860-1111",
+    "name": "秋田県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.akita.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "023-630-2211",
+    "name": "山形県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.yamagata.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "024-521-1111",
+    "name": "福島県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.fukushima.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "029-301-1111",
+    "name": "茨城県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.ibaraki.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "028-623-2323",
+    "name": "栃木県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.tochigi.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "027-223-1111",
+    "name": "群馬県庁",
     "sub": "代表電話",
     "cat": "公共機関",
-    "source": "https://www.police.pref.aichi.jp/",
-    "checked": "2026-11-29",
-    "spoofed": true
+    "source": "https://www.pref.gunma.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "048-824-2111",
+    "name": "埼玉県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.saitama.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "043-223-2110",
+    "name": "千葉県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.chiba.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-5321-1111",
+    "name": "東京都庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.metro.tokyo.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "045-210-1111",
+    "name": "神奈川県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.kanagawa.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "025-285-5511",
+    "name": "新潟県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.niigata.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "076-431-4111",
+    "name": "富山県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.toyama.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "076-225-1111",
+    "name": "石川県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.ishikawa.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0776-21-1111",
+    "name": "福井県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.fukui.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "055-237-1111",
+    "name": "山梨県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.yamanashi.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "026-232-0111",
+    "name": "長野県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.nagano.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "058-272-1111",
+    "name": "岐阜県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.gifu.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "059-224-3070",
+    "name": "三重県庁",
+    "sub": "県庁電話案内",
+    "cat": "公共機関",
+    "source": "https://www.pref.mie.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "077-528-3993",
+    "name": "滋賀県庁",
+    "sub": "総合案内",
+    "cat": "公共機関",
+    "source": "https://www.pref.shiga.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "075-451-8111",
+    "name": "京都府庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.kyoto.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-6941-0351",
+    "name": "大阪府庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.osaka.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "078-341-7711",
+    "name": "兵庫県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://web.pref.hyogo.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0742-22-1101",
+    "name": "奈良県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.nara.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "073-432-4111",
+    "name": "和歌山県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.wakayama.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0857-26-7111",
+    "name": "鳥取県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.tottori.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0852-22-5111",
+    "name": "島根県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.shimane.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "086-224-2111",
+    "name": "岡山県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.okayama.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "082-228-2111",
+    "name": "広島県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.hiroshima.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "083-922-3111",
+    "name": "山口県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.yamaguchi.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "088-621-2500",
+    "name": "徳島県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.tokushima.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "087-831-1111",
+    "name": "香川県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.kagawa.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "089-941-2111",
+    "name": "愛媛県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.ehime.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "088-823-1111",
+    "name": "高知県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.kochi.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "092-651-1111",
+    "name": "福岡県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.fukuoka.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0952-24-2111",
+    "name": "佐賀県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.saga.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "095-824-1111",
+    "name": "長崎県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.nagasaki.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "097-536-1111",
+    "name": "大分県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.oita.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "099-286-2111",
+    "name": "鹿児島県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.kagoshima.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "098-866-2333",
+    "name": "沖縄県庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.okinawa.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "096-383-1111",
+    "name": "熊本県庁",
+    "sub": "県庁代表",
+    "cat": "公共機関",
+    "source": "https://www.pref.kumamoto.jp/soshiki/1/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "011-211-2111",
+    "name": "札幌市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.sapporo.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "022-261-1111",
+    "name": "仙台市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.sendai.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "048-829-1111",
+    "name": "さいたま市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.saitama.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "044-200-2111",
+    "name": "川崎市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.kawasaki.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "025-228-1000",
+    "name": "新潟市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.niigata.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "052-961-1111",
+    "name": "名古屋市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.nagoya.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "075-222-3111",
+    "name": "京都市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.kyoto.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-6208-8181",
+    "name": "大阪市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.osaka.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "072-233-1101",
+    "name": "堺市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.sakai.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "086-803-1000",
+    "name": "岡山市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.okayama.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "082-245-2111",
+    "name": "広島市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.hiroshima.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "092-711-4111",
+    "name": "福岡市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.fukuoka.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "096-328-2111",
+    "name": "熊本市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.kumamoto.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-3581-4321",
+    "name": "警視庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.keishicho.metro.tokyo.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "017-723-4211",
+    "name": "青森県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.aomori.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "022-221-7171",
+    "name": "宮城県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.miyagi.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "018-863-1111",
+    "name": "秋田県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.akita.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "024-522-2151",
+    "name": "福島県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.fukushima.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "027-243-0110",
+    "name": "群馬県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.gunma.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "043-201-0110",
+    "name": "千葉県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.chiba.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "045-211-1212",
+    "name": "神奈川県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.kanagawa.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "059-222-0110",
+    "name": "三重県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.mie.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-6943-1234",
+    "name": "大阪府警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.osaka.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "078-341-7441",
+    "name": "兵庫県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.hyogo.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0742-23-0110",
+    "name": "奈良県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.nara.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "073-423-0110",
+    "name": "和歌山県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.wakayama.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "088-622-3101",
+    "name": "徳島県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.tokushima.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "089-934-0110",
+    "name": "愛媛県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.ehime.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "088-826-0110",
+    "name": "高知県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.kochi.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "092-641-4141",
+    "name": "福岡県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.fukuoka.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0952-24-1111",
+    "name": "佐賀県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.saga.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "098-862-0110",
+    "name": "沖縄県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.okinawa.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-200-000",
+    "name": "ヤマト運輸",
+    "sub": "コールセンター（ナビダイヤル）",
+    "cat": "物流",
+    "source": "https://www.kuronekoyamato.co.jp/ytc/info/info_260916_1.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-232-886",
+    "name": "日本郵便",
+    "sub": "お客様サービス相談センター（固定電話から）",
+    "cat": "物流",
+    "source": "https://www.post.japanpost.jp/question/contact-us/index2.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0800-919-0157",
+    "name": "ソフトバンク",
+    "sub": "カスタマーサポート総合案内（一般電話から）",
+    "cat": "通信",
+    "source": "https://www.softbank.jp/online-shop/contacts/tokutei/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-956-999",
+    "name": "三井住友銀行",
+    "sub": "フリーダイヤル（預金の不正払戻の連絡・時間外）",
+    "cat": "銀行・カード",
+    "source": "https://www.smbc.co.jp/contact_list.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-002-211",
+    "name": "東京ガス",
+    "sub": "お客さまセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.tokyo-gas.co.jp/important/notice_01.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-3344-9100",
+    "name": "東京ガス",
+    "sub": "お客さまセンター（IP電話・海外から）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.tokyo-gas.co.jp/important/notice_01.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-12-6565",
+    "name": "北海道電力",
+    "sub": "ほくでん契約センター（電気のお申し込み）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.hepco.co.jp/home/move/move02.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "011-251-1111",
+    "name": "北海道電力",
+    "sub": "本店",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.hepco.co.jp/corporate/company/branch/index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-550-220",
+    "name": "東北電力",
+    "sub": "お問い合わせ（その他）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.tohoku-epco.co.jp/dprivate/inquery/call/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-066-774",
+    "name": "東北電力",
+    "sub": "ご契約のお申込み",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.tohoku-epco.co.jp/dprivate/inquery/call/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-776-453",
+    "name": "北陸電力",
+    "sub": "お客さまサービスセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.rikuden.co.jp/m/toiawase/index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-181-210",
+    "name": "中国電力",
+    "sub": "お問い合わせ（鳥取県）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.energia.co.jp/office/add-sales.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-833-103",
+    "name": "中国電力",
+    "sub": "お問い合わせ（島根県）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.energia.co.jp/office/add-sales.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-411-669",
+    "name": "中国電力",
+    "sub": "お問い合わせ（岡山県）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.energia.co.jp/office/add-sales.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-297-510",
+    "name": "中国電力",
+    "sub": "お問い合わせ（広島県）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.energia.co.jp/office/add-sales.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-612-530",
+    "name": "中国電力",
+    "sub": "お問い合わせ（山口県）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.energia.co.jp/office/add-sales.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-459-123",
+    "name": "四国電力",
+    "sub": "引越し専用ダイヤル",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.yonden.co.jp/customer/contact/contact.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-586-391",
+    "name": "沖縄電力",
+    "sub": "料金・その他のお問い合わせ",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.okiden.co.jp/common/contact/kouri/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-586-390",
+    "name": "沖縄電力",
+    "sub": "お引越しの申込み",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.okiden.co.jp/common/contact/kouri/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-091-100",
+    "name": "東京都水道局",
+    "sub": "お客さまセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.waterworks.metro.tokyo.lg.jp/tetsuduki/madoguchi/center",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "045-847-6262",
+    "name": "横浜市水道局",
+    "sub": "お客さまサービスセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/suido-gesui/suido/toiawase/osc.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-6458-1132",
+    "name": "大阪市水道局",
+    "sub": "お客さまセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.city.osaka.lg.jp/suido/page/0000019257.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "052-884-5959",
+    "name": "名古屋市上下水道局",
+    "sub": "お客さま受付センター（名水ダイヤル）",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.water.city.nagoya.jp/category/renraku/1040.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "011-211-7770",
+    "name": "札幌市水道局",
+    "sub": "水道局電話受付センター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.city.sapporo.jp/suido/riyosya/contact/emergency.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "092-532-1010",
+    "name": "福岡市水道局",
+    "sub": "お客さまセンター",
+    "cat": "電力・ガス・水道",
+    "source": "https://www.city.fukuoka.lg.jp/mizu/eigyo/non-japanese.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-3477-0109",
+    "name": "東急電鉄",
+    "sub": "東急お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.tokyu.co.jp/railway/customer/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-3325-6644",
+    "name": "京王電鉄",
+    "sub": "京王お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.keio.co.jp/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-005-712",
+    "name": "西武鉄道",
+    "sub": "お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.seiburailway.jp/railway/barrierfree/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-5962-0102",
+    "name": "東武鉄道",
+    "sub": "お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.tobu.co.jp/railway/customer_center/tel/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-5789-8686",
+    "name": "京急電鉄",
+    "sub": "京急ご案内センター",
+    "cat": "交通",
+    "source": "https://www.keikyu.co.jp/company/csr/customer.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "045-225-9696",
+    "name": "京急電鉄",
+    "sub": "京急ご案内センター",
+    "cat": "交通",
+    "source": "https://www.keikyu.co.jp/company/csr/customer.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-081-160",
+    "name": "京成電鉄",
+    "sub": "京成お客様ダイヤル",
+    "cat": "交通",
+    "source": "https://www.keisei.co.jp/keisei/faq/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "045-319-2111",
+    "name": "相模鉄道",
+    "sub": "相鉄お客様センター",
+    "cat": "交通",
+    "source": "https://www.sotetsu.co.jp/support/form/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "050-3536-3957",
+    "name": "近畿日本鉄道",
+    "sub": "近鉄電車テレフォンセンター",
+    "cat": "交通",
+    "source": "https://www.kintetsu.co.jp/senden/Railway/eticket/faq/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-089-500",
+    "name": "阪急電鉄",
+    "sub": "交通ご案内センター",
+    "cat": "交通",
+    "source": "https://www.hankyu.co.jp/en/inquiry/index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-6945-4560",
+    "name": "京阪電車",
+    "sub": "京阪電車お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.keihan.co.jp/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "050-3090-2608",
+    "name": "南海電鉄",
+    "sub": "南海電鉄コールセンター",
+    "cat": "交通",
+    "source": "https://www.nankai.co.jp/contact/tel/traffic.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-025-151",
+    "name": "名古屋鉄道",
+    "sub": "お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.meitetsu.co.jp/customer-center/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-039-283",
+    "name": "スカイマーク",
+    "sub": "予約センター（ご予約・運航状況）",
+    "cat": "交通",
+    "source": "https://www.skymark.co.jp/ja/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-001-292",
+    "name": "Peach",
+    "sub": "コンタクトセンター",
+    "cat": "交通",
+    "source": "https://shop.flypeach.com/peach/shop/guide/law.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-073-200",
+    "name": "スターフライヤー",
+    "sub": "SF CALL CENTER（国内線予約・案内）",
+    "cat": "交通",
+    "source": "https://www.starflyer.jp/reservation.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-037-283",
+    "name": "ソラシドエア",
+    "sub": "予約・案内センター",
+    "cat": "交通",
+    "source": "https://www.solaseedair.jp/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-7637-8817",
+    "name": "ソラシドエア",
+    "sub": "予約・案内センター（有料）",
+    "cat": "交通",
+    "source": "https://www.solaseedair.jp/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-108-420",
+    "name": "ゆうちょ銀行",
+    "sub": "ゆうちょコールセンター",
+    "cat": "銀行・カード",
+    "source": "https://www.jp-bank.japanpost.jp/contact/ctt_index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-691-068",
+    "name": "楽天銀行",
+    "sub": "カスタマーセンター（個人口座）",
+    "cat": "銀行・カード",
+    "source": "https://www.rakuten-bank.co.jp/info/2025/250226-2.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-691-021",
+    "name": "楽天銀行",
+    "sub": "カスタマーセンター（デビットカード）",
+    "cat": "銀行・カード",
+    "source": "https://www.rakuten-bank.co.jp/debit-card/support/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-444-964",
+    "name": "PayPay銀行",
+    "sub": "キャッシュカード・トークン紛失の連絡",
+    "cat": "銀行・カード",
+    "source": "https://www.paypay-bank.co.jp/support/customer.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-4376-8506",
+    "name": "PayPay銀行",
+    "sub": "振り込め詐欺被害ご相談窓口",
+    "cat": "銀行・カード",
+    "source": "https://www.paypay-bank.co.jp/support/customer.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-794-082",
+    "name": "JCB",
+    "sub": "紛失盗難受付デスク",
+    "cat": "銀行・カード",
+    "source": "https://www.jcb.co.jp/support/lost-and-stolen.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-666-910",
+    "name": "楽天カード",
+    "sub": "コンタクトセンター",
+    "cat": "銀行・カード",
+    "source": "https://www.rakuten-card.co.jp/support/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-071-090",
+    "name": "イオンカード",
+    "sub": "イオンカードコールセンター",
+    "cat": "銀行・カード",
+    "source": "https://www.aeon.co.jp/inquiry/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-131-089",
+    "name": "イオン銀行",
+    "sub": "イオン銀行コールセンター",
+    "cat": "銀行・カード",
+    "source": "https://www.aeon.co.jp/inquiry/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-711-372",
+    "name": "セブン-イレブン・ジャパン",
+    "sub": "お客様相談室",
+    "cat": "小売・生活",
+    "source": "https://www.sej.co.jp/privacy_policy.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-073-963",
+    "name": "ローソン",
+    "sub": "ローソンカスタマーセンター",
+    "cat": "小売・生活",
+    "source": "https://lawson-faq.lawson.co.jp/faq/show/137?category_id=2&site_domain=default",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-079-188",
+    "name": "ファミリーマート",
+    "sub": "お客様相談室",
+    "cat": "小売・生活",
+    "source": "https://www.inq.family.co.jp/familymart/QA_Customer/web/knowledge13447.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0120-014-210",
+    "name": "ニトリ",
+    "sub": "お客様相談室（固定電話から）",
+    "cat": "小売・生活",
+    "source": "https://www.nitori-net.jp/ec/characteristic/kaden-onlineadviser/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-064-210",
+    "name": "ニトリ",
+    "sub": "お客様相談室（携帯電話から）",
+    "cat": "小売・生活",
+    "source": "https://www.nitori-net.jp/ec/characteristic/kaden-onlineadviser/",
+    "checked": "2026-12-02"
   }
 ]

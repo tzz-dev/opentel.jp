@@ -28,7 +28,7 @@ export function formatDate(iso: string) {
 
 export const entriesByCategory = (cat: string) => ENTRIES.filter((e) => e.cat === cat);
 
-export const SAMPLE_QUERIES = ["0120-995-001", "03-5321-1111", "052-951-1611", "+1 202-555-0147"];
+export const SAMPLE_QUERIES = ["0120-995-001", "03-5321-1111", "+1 202-555-0147"];
 
 export const STATS = [
   {
