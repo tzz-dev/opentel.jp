@@ -4,10 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "data:build": "node scripts/build-data.ts",
+    "prebuild": "node scripts/build-data.ts --check",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node --test lib/lookup.test.ts"
+    "test": "node --test lib/*.test.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

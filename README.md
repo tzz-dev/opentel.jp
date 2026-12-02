@@ -4,7 +4,7 @@
 
 企業・公共機関が公式サイトで公開している窓口番号だけを収録し、1 件ごとに出典と確認日を付けます。個人の電話番号や、番号帳サイトのユーザー投稿は収録しません。
 
-> 現状はプロトタイプです。収録データは 6 件のデモ（分類ごとの総件数 153 件は表示用の値）で、正式版では種子 CSV から全件を生成する予定です。
+> 現状はプロトタイプです。収録データは `apps/web/data/entries.csv` の 6 件のみ（件数は CSV から集計）。出典 URL は公式サイトのトップページで、番号が掲載された個別ページへの差し替えが必要です。
 
 ## 機能
 
@@ -36,6 +36,16 @@ pnpm --filter web test
 ```
 
 > `pnpm --filter web lint` は、現在 typescript-eslint が TypeScript 7 に未対応のため動作しません。
+
+## 収録データの更新
+
+正本は `apps/web/data/entries.csv`。列は `num,name,sub,cat,source_url,checked_at,spoofed`（`checked_at` は YYYY-MM-DD、`spoofed` は空か `true`）。分類は `lib/seed.ts` の `CATEGORY_ORDER` のものだけ使えます。
+
+```bash
+pnpm --filter web data:build   # 検証して lib/entries.generated.json を生成（コミット対象）
+```
+
+`pnpm build` の前に生成物が最新か自動で確認します。不正な行（番号形式・重複・未知の分類・http の URL など）は行番号付きで報告されます。
 
 ## Google Tag Manager
 

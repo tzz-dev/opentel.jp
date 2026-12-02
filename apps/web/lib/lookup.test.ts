@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { lookup, type Entry } from "./lookup.ts";
 
-const e: Entry = { num: "03-5321-1111", name: "東京都庁", sub: "代表電話", cat: "公共機関" };
+const e: Entry = { num: "03-5321-1111", name: "東京都庁", sub: "代表電話", cat: "公共機関", source: "https://example.jp/", checked: "2026-11-29" };
 const db = { "0353211111": e };
 
 test("公式番号にヒットする（ハイフン有無）", () => {

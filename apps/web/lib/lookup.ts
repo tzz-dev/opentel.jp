@@ -4,6 +4,10 @@ export type Entry = {
   name: string;
   sub: string;
   cat: string;
+  /** 公式出典ページ（番号が掲載されている公式サイトの URL） */
+  source: string;
+  /** 最終確認日（YYYY-MM-DD） */
+  checked: string;
   /** 発信者番号の偽装に使われた事例がある公式番号 */
   spoofed?: boolean;
 };
