@@ -1,4 +1,4 @@
-import { digitsOf, type Entry } from "./lookup.ts";
+import { digitsOf, isDomesticDigits, type Entry } from "./lookup.ts";
 
 /** 分類の表示順。CSV の cat はここにあるものだけ許可する。 */
 export const CATEGORY_ORDER = [
@@ -58,7 +58,7 @@ export function buildEntries(csv: string): Entry[] {
     const [num, name, sub, cat, source, checked, spoofed] = r.map((s) => s.trim());
 
     const digits = digitsOf(num);
-    if (!NUM_RE.test(num) || digits.length < 10 || digits.length > 11) err(`番号の形式が不正: "${num}"（例 03-5321-1111）`);
+    if (!NUM_RE.test(num) || !isDomesticDigits(digits)) err(`番号の形式が不正: "${num}"（例 03-5321-1111）`);
     else if (seen.has(digits)) err(`番号が ${seen.get(digits)} 行目と重複: ${num}`);
     else seen.set(digits, line);
 

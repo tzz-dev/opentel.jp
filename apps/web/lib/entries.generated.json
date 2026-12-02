@@ -1406,5 +1406,13 @@
     "cat": "交通",
     "source": "https://www.tokyometro.jp/support/telephone/index.html",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "0077-7-111",
+    "name": "au（KDDI）",
+    "sub": "KDDIお客さまセンター（一般電話から）",
+    "cat": "通信",
+    "source": "https://www.kddi.com/corporate/kddi/public/privacy/",
+    "checked": "2026-12-02"
   }
 ]
