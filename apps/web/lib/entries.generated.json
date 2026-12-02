@@ -1086,5 +1086,13 @@
     "cat": "小売・生活",
     "source": "https://www.nitori-net.jp/ec/characteristic/kaden-onlineadviser/",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "054-221-2455",
+    "name": "静岡県庁",
+    "sub": "県庁案内",
+    "cat": "公共機関",
+    "source": "https://www.pref.shizuoka.jp/kensei/introduction/kenchosha/1002011/1009017.html",
+    "checked": "2026-12-02"
   }
 ]
