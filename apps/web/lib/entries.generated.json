@@ -1110,5 +1110,21 @@
     "cat": "公共機関",
     "source": "https://www.city.sagamihara.kanagawa.jp/kurashi/shisetsu/hoken_fukushi/hoken_iryo/1002814.html",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "054-254-2111",
+    "name": "静岡市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.shizuoka.lg.jp/556_000024.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "053-457-2111",
+    "name": "浜松市役所",
+    "sub": "代表電話（市民コールセンター）",
+    "cat": "公共機関",
+    "source": "https://www.city.hamamatsu.shizuoka.jp/koho2/sosiki/top.html",
+    "checked": "2026-12-02"
   }
 ]
