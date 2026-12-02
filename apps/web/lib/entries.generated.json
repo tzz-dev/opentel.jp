@@ -830,5 +830,149 @@
     "cat": "電力・ガス・水道",
     "source": "https://www.city.fukuoka.lg.jp/mizu/eigyo/non-japanese.html",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "03-3477-0109",
+    "name": "東急電鉄",
+    "sub": "東急お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.tokyu.co.jp/railway/customer/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-3325-6644",
+    "name": "京王電鉄",
+    "sub": "京王お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.keio.co.jp/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-005-712",
+    "name": "西武鉄道",
+    "sub": "お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.seiburailway.jp/railway/barrierfree/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-5962-0102",
+    "name": "東武鉄道",
+    "sub": "お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.tobu.co.jp/railway/customer_center/tel/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-5789-8686",
+    "name": "京急電鉄",
+    "sub": "京急ご案内センター",
+    "cat": "交通",
+    "source": "https://www.keikyu.co.jp/company/csr/customer.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "045-225-9696",
+    "name": "京急電鉄",
+    "sub": "京急ご案内センター",
+    "cat": "交通",
+    "source": "https://www.keikyu.co.jp/company/csr/customer.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-081-160",
+    "name": "京成電鉄",
+    "sub": "京成お客様ダイヤル",
+    "cat": "交通",
+    "source": "https://www.keisei.co.jp/keisei/faq/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "045-319-2111",
+    "name": "相模鉄道",
+    "sub": "相鉄お客様センター",
+    "cat": "交通",
+    "source": "https://www.sotetsu.co.jp/support/form/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "050-3536-3957",
+    "name": "近畿日本鉄道",
+    "sub": "近鉄電車テレフォンセンター",
+    "cat": "交通",
+    "source": "https://www.kintetsu.co.jp/senden/Railway/eticket/faq/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-089-500",
+    "name": "阪急電鉄",
+    "sub": "交通ご案内センター",
+    "cat": "交通",
+    "source": "https://www.hankyu.co.jp/en/inquiry/index.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-6945-4560",
+    "name": "京阪電車",
+    "sub": "京阪電車お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.keihan.co.jp/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "050-3090-2608",
+    "name": "南海電鉄",
+    "sub": "南海電鉄コールセンター",
+    "cat": "交通",
+    "source": "https://www.nankai.co.jp/contact/tel/traffic.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-025-151",
+    "name": "名古屋鉄道",
+    "sub": "お客さまセンター",
+    "cat": "交通",
+    "source": "https://www.meitetsu.co.jp/customer-center/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-039-283",
+    "name": "スカイマーク",
+    "sub": "予約センター（ご予約・運航状況）",
+    "cat": "交通",
+    "source": "https://www.skymark.co.jp/ja/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-001-292",
+    "name": "Peach",
+    "sub": "コンタクトセンター",
+    "cat": "交通",
+    "source": "https://shop.flypeach.com/peach/shop/guide/law.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-073-200",
+    "name": "スターフライヤー",
+    "sub": "SF CALL CENTER（国内線予約・案内）",
+    "cat": "交通",
+    "source": "https://www.starflyer.jp/reservation.html",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0570-037-283",
+    "name": "ソラシドエア",
+    "sub": "予約・案内センター",
+    "cat": "交通",
+    "source": "https://www.solaseedair.jp/contact/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-7637-8817",
+    "name": "ソラシドエア",
+    "sub": "予約・案内センター（有料）",
+    "cat": "交通",
+    "source": "https://www.solaseedair.jp/contact/",
+    "checked": "2026-12-02"
   }
 ]
