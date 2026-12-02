@@ -36,7 +36,7 @@ export function SiteFooter() {
           本サイトの判定は注意喚起を目的としたもので、特定の番号が詐欺であると断定するものではありません。また、データベースに登録がない番号は「未確認」であり、それ自体は詐欺の証拠でも安全の証拠でもありません。不審な電話を受けた場合は、最寄りの警察署または警察相談専用電話「#9110」へご相談ください。
         </div>
         <div className="flex flex-wrap justify-between gap-3.5 pt-[22px] pb-[34px] text-[.8rem] text-ink-3">
-          <span>OpenTel（プロトタイプ）</span>
+          <span>OpenTel</span>
           <span>データ最終確認：{CHECKED}</span>
         </div>
       </div>
