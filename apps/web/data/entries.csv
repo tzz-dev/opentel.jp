@@ -176,3 +176,5 @@ num,name,sub,cat,source_url,checked_at,spoofed
 0570-200-222,東京メトロ,お客様センター（その他のお問い合わせ）,交通,https://www.tokyometro.jp/support/telephone/index.html,2026-12-02,
 0570-033-555,東京メトロ,お忘れ物のお問い合わせ,交通,https://www.tokyometro.jp/support/telephone/index.html,2026-12-02,
 0077-7-111,au（KDDI）,KDDIお客さまセンター（一般電話から）,通信,https://www.kddi.com/corporate/kddi/public/privacy/,2026-12-02,
+052-961-2111,愛知県庁,県庁の電話番号,公共機関,https://www.pref.aichi.jp/,2026-12-02,
+052-951-1611,愛知県警察本部,代表電話,公共機関,https://www.pref.aichi.jp/police/syokai/shozaichi/honbu.html,2026-12-02,

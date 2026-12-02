@@ -1414,5 +1414,21 @@
     "cat": "通信",
     "source": "https://www.kddi.com/corporate/kddi/public/privacy/",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "052-961-2111",
+    "name": "愛知県庁",
+    "sub": "県庁の電話番号",
+    "cat": "公共機関",
+    "source": "https://www.pref.aichi.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "052-951-1611",
+    "name": "愛知県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.pref.aichi.jp/police/syokai/shozaichi/honbu.html",
+    "checked": "2026-12-02"
   }
 ]
