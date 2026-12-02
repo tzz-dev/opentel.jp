@@ -33,3 +33,14 @@ test("不正な入力は invalid、空は empty", () => {
   assert.equal(lookup("+1", db).kind, "invalid");
   assert.equal(lookup("   ", db).kind, "empty");
 });
+
+test("0077 で始まる 8 桁の KDDI 無料番号だけは短い番号として受け付ける", () => {
+  const au: Entry = { num: "0077-7-111", name: "au（KDDI）", sub: "お客さまセンター", cat: "通信", source: "https://example.jp/", checked: "2026-12-02" };
+  const d = { "00777111": au };
+  assert.equal(lookup("0077-7-111", d).kind, "verified");
+  assert.equal(lookup("00777111", d).kind, "verified");
+  assert.equal(lookup("0077-7-112", d).kind, "unknown");
+  // 0077 以外の 8 桁は従来どおり不正
+  assert.equal(lookup("0312-3456", d).kind, "invalid");
+  assert.equal(lookup("0077-711", d).kind, "invalid");
+});

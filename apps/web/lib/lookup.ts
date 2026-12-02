@@ -24,6 +24,16 @@ export type LookupResult =
 export const digitsOf = (num: string) => num.replace(/\D/g, "");
 
 /**
+ * 国内番号として受け付ける桁数か。通常は 10〜11 桁。
+ * KDDI の 0077 で始まる 8 桁の無料番号（0077-7-111 など）だけを例外として許可する。
+ */
+export function isDomesticDigits(digits: string): boolean {
+  if (!digits.startsWith("0")) return false;
+  if (digits.length === 10 || digits.length === 11) return true;
+  return digits.length === 8 && digits.startsWith("0077");
+}
+
+/**
  * 入力を正規化する。全角→半角、+81 → 国内表記(0始まり)。
  * 戻り値の intl が true のときは日本以外の国際番号。
  */
@@ -46,7 +56,7 @@ export function normalize(raw: string):
         : { ok: false };
     }
   }
-  if (!digits.startsWith("0") || digits.length < 10 || digits.length > 11) {
+  if (!isDomesticDigits(digits)) {
     return { ok: false };
   }
   return { ok: true, digits, intl: false };
