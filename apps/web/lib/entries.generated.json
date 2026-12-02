@@ -374,5 +374,261 @@
     "cat": "公共機関",
     "source": "https://www.pref.kumamoto.jp/soshiki/1/",
     "checked": "2026-12-02"
+  },
+  {
+    "num": "011-211-2111",
+    "name": "札幌市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.sapporo.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "022-261-1111",
+    "name": "仙台市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.sendai.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "048-829-1111",
+    "name": "さいたま市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.saitama.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "044-200-2111",
+    "name": "川崎市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.kawasaki.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "025-228-1000",
+    "name": "新潟市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.niigata.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "052-961-1111",
+    "name": "名古屋市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.nagoya.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "075-222-3111",
+    "name": "京都市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.kyoto.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-6208-8181",
+    "name": "大阪市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.osaka.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "072-233-1101",
+    "name": "堺市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.sakai.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "086-803-1000",
+    "name": "岡山市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.okayama.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "082-245-2111",
+    "name": "広島市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.hiroshima.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "092-711-4111",
+    "name": "福岡市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.fukuoka.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "096-328-2111",
+    "name": "熊本市役所",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.city.kumamoto.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "03-3581-4321",
+    "name": "警視庁",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.keishicho.metro.tokyo.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "017-723-4211",
+    "name": "青森県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.aomori.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "022-221-7171",
+    "name": "宮城県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.miyagi.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "018-863-1111",
+    "name": "秋田県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.akita.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "024-522-2151",
+    "name": "福島県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.fukushima.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "027-243-0110",
+    "name": "群馬県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.gunma.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "043-201-0110",
+    "name": "千葉県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.chiba.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "045-211-1212",
+    "name": "神奈川県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.kanagawa.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "059-222-0110",
+    "name": "三重県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.mie.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "06-6943-1234",
+    "name": "大阪府警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.osaka.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "078-341-7441",
+    "name": "兵庫県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.hyogo.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0742-23-0110",
+    "name": "奈良県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.nara.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "073-423-0110",
+    "name": "和歌山県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.wakayama.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "088-622-3101",
+    "name": "徳島県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.tokushima.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "089-934-0110",
+    "name": "愛媛県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.ehime.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "088-826-0110",
+    "name": "高知県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.kochi.lg.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "092-641-4141",
+    "name": "福岡県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.fukuoka.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "0952-24-1111",
+    "name": "佐賀県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.saga.jp/",
+    "checked": "2026-12-02"
+  },
+  {
+    "num": "098-862-0110",
+    "name": "沖縄県警察本部",
+    "sub": "代表電話",
+    "cat": "公共機関",
+    "source": "https://www.police.pref.okinawa.jp/",
+    "checked": "2026-12-02"
   }
 ]
